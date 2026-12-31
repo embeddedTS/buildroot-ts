@@ -1,0 +1,10 @@
+config BR2_PACKAGE_SILOD
+	bool "silod"
+	depends on BR2_PACKAGE_HOST_RUSTC_TARGET_ARCH_SUPPORTS
+	select BR2_PACKAGE_HOST_RUSTC
+	help
+	  Monitor TS-SILO supercapacitor events from the tssilo kernel
+	  driver, run power event hooks and initiate a clean shutdown
+	  when the remaining charge reaches a critical level.
+
+	  https://github.com/embeddedTS/silod
